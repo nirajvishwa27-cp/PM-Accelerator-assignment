@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::selection {
+  @apply bg-coral text-ink;
+}
+:focus-visible {
+  @apply outline outline-2 outline-gold outline-offset-2 rounded;
+}
